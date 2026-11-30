@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="registration-form-validation.css">
+</head>
+<body>
+    <h1>Student Registration form</h1>
+    <form action="" method="get" id="form" class="">
+        <div class="row">
+            <div class="col">
+                <input type="text" placeholder="Full Name" class="form-control rounded-pill name">
+            </div>
+            <div class="col">
+                <input type="email" placeholder="Email" class="form-control rounded-pill email">
+            </div>
+        </div>
+        <div class="row">
+            <div class="col">
+                <input type="tel" placeholder="Phone Number" class="form-control rounded-pill Phone">
+            </div>
+            <div class="col">
+                <input type="number" placeholder="Age" class="form-control rounded-pill age">
+            </div>
+        </div>
+        <div class="row">
+            <div class="col">
+                <input type="password" placeholder="Password" class="form-control rounded-pill password">
+            </div>
+            <div class="col">
+                <input type="password" placeholder="Confirm Password" class="form-control rounded-pill Password2">
+            </div>
+        </div>
+        <label for="genders" class="me-3">Gender</label>
+        <input type="radio" class="gender1" id="gender1" name="gender">
+        <label for="gender1" class="me-3">Female</label>
+        <input type="radio" class="gender2" id="gender2" name="gender">
+        <label for="gender2" class="me-3">Male</label>
+        <br>
+        <select name="course" id="course" class="form-select rounded-pill">
+            <option value=""></option>
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="js">JAVA SCRIPT</option>
+            <option value="py">PYTHON</option>
+        </select>
+        <br>
+        <input type="checkbox" id="checkbox">
+        <label for="checkbox" class="text-gray">I agree to the Terms & Conditions</label>
+        <br>
+        <div id="error" ></div> 
+        <div class="d-grid">
+            <button type="submit" class="btn btn-sub rounded-pill">Submit</button>
+        </div>
+    </form>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script defer src="registration-form-validation.js"></script>
+</body>
+</html>

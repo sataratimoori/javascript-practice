@@ -1,0 +1,51 @@
+body{
+    background-color: #DAF1DD;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+h1{
+    color: #305232;
+    text-align: center;
+    margin-top: 5rem;
+}
+
+form {
+    width: 60%;
+    margin: 5rem auto;
+    /* text-align: center; */
+}
+
+input, button, select, option{
+    border: none;
+    padding: 0.7rem;
+    margin-bottom: 1rem;
+
+}
+input, select{
+    background-color: #91AF97 !important;
+    color: #305232 !important;
+}
+input::placeholder{
+    color: #305232;
+}
+
+.text-gray{
+    color: #99A899;
+}
+
+.btn-sub{
+    background-color: #305232;
+    color: white;
+}
+.btn-sub:hover{
+    background-color: #305232;
+    color: white;
+}
+
+.is-invalid {
+    border: 2px solid red !important;
+}
+
+#error{
+    color: red;
+}
